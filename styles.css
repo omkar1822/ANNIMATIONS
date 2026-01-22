@@ -1,0 +1,161 @@
+ 
+        /* ------------------------------
+           GLOBAL STYLES
+        ------------------------------ */
+        body {
+            font-family: Arial, sans-serif;
+            background: aqua;
+            padding: 20px;
+        }
+        h1{
+             text-align: center;
+             color:brown
+        }
+
+         h2 {
+            color: #333;
+           
+        }
+        h3 {
+            text-align: center;
+            color:green;
+        }
+
+        section {
+            background: #e2dbdb;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* ------------------------------
+           1. TRANSITION EXAMPLE
+        ------------------------------ */
+        .btn {
+            padding: 12px 25px;
+            background:black;
+            color: white;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.5s, transform 0.5s;
+        }
+        
+        .btn:hover {
+            background: blue;
+            transform: scale(1.1);
+        }
+
+        /* ------------------------------
+           2. SIMPLE KEYFRAMES ANIMATION
+        ------------------------------ */
+        .box {
+            width: 100px;
+            height: 100px;
+            border-radius: 20%;
+            background: rgb(43, 0, 255);
+            animation: moveBox 4s infinite alternate;
+        }
+
+       @keyframes moveBox {
+            from {
+                transform: translateX(0px);
+            }
+            to {
+                transform: translateX(400px);
+            }
+        }
+
+        /* ------------------------------
+           3. FADE IN ANIMATION
+        ------------------------------ */
+        .fade {
+            opacity: 0;
+            animation: fadeIn 6s forwards;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0.2; }
+            to { opacity: 1; }
+        }
+
+        /* ------------------------------
+           4. BOUNCE ANIMATION
+        ------------------------------ */
+        .bounce {
+            /*width: 100px;
+            height: 100px;
+            background: orange;*/
+            font-size: 2em;
+            color:orangered;
+            animation: bounce 5s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-80px);
+            }
+        }
+
+        /* ------------------------------
+           5. ROTATING LOADER
+        ------------------------------ */
+        .loader {
+            width: 60px;
+            height: 60px;
+            border: 9px solid #ccc;
+            border-top: 8px solid rgb(23, 44, 149);
+            border-radius: 50%;
+            animation: spin 0.5s linear infinite;
+        }
+
+        @keyframes spin {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+
+        /* ------------------------------
+           6. SLIDE IN EFFECT
+        ------------------------------ */
+        .slide {
+            width: 200px;
+            padding: 15px;
+            background: rgb(128, 38, 0);
+            color: white;
+            animation: slideIn 1s ease-out;
+        }
+
+        @keyframes slideIn {
+            from {
+                transform: translateX(10px);
+                opacity: 10;
+            }
+            to {
+                transform: translateX(100);
+                opacity: 1;
+            }
+        }
+
+        /* ------------------------------
+           7. ANIMATION DELAY & DIRECTION
+        ------------------------------ */
+        .delayed {
+           width: 100px;
+            height: 100px;
+            animation: rotateBox 2s linear infinite reverse;
+            animation-delay: 1.5s;
+        }
+
+        @keyframes rotateBox {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+       .container{
+        color: black;
+       }
+    
